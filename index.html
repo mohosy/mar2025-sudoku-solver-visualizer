@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sudoku Solver Visualizer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Sudoku Solver Visualizer</h1>
+    <p>Constraint-based backtracking solver with live decision tracing.</p>
+  </header>
+
+  <main>
+    <section class="panel board-wrap">
+      <h2>Board</h2>
+      <div id="board"></div>
+    </section>
+
+    <section class="panel controls">
+      <h2>Solver Controls</h2>
+      <div class="actions">
+        <button id="loadEasy">Load Easy</button>
+        <button id="loadHard">Load Hard</button>
+        <button id="step">Step Solve</button>
+        <button id="solve">Solve All</button>
+        <button id="reset">Reset</button>
+      </div>
+      <article class="stats">
+        <p>Decisions: <strong id="decisions">0</strong></p>
+        <p>Backtracks: <strong id="backtracks">0</strong></p>
+        <p>Status: <strong id="status">Ready</strong></p>
+      </article>
+      <ul id="trace"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
